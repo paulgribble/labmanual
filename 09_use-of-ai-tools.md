@@ -4,6 +4,8 @@ Artificial intelligence tools such as large language models have become widely a
 
 However, in our lab it is not appropriate to use AI tools to perform the intellectual work that lies at the heart of our work as scientists. This includes synthesizing ideas from the literature, generating research questions or hypotheses, critically evaluating papers, drafting the content of a research paper, or grant proposal, or formulating arguments and interpretations. These kinds of tasks are precisely what you are here to learn to do, as scientists in training.
 
+In our lab we do not use AI to generate text.
+
 The purpose of graduate and postdoctoral training is to develop your capacity for independent scientific thought, and to train you in the skills necessary for scientific work. That capacity grows through intellectual struggle, through the slow and sometimes frustrating process of reading deeply, thinking carefully, writing, and rewriting, and in doing so refining your ideas. These skills include reading papers, synthesizing information, writing prose, and writing code. Your supervisor and your other mentors play a crucial role in guiding your intellectual development, through discussion and critique.
 
 If you outsource your mental work to an AI tool, you deprive yourself of the experiences that build expertise and intellectual maturity. Science advances because human minds engage seriously with hard problems. Our aim in this lab is to cultivate that engagement, not to shortcut it.
